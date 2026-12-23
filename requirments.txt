@@ -1,5 +1,4 @@
-import streamlit as st
-
-st.set_page_config(page_title="Evidence Custody")
-st.title("Digital Evidence Chain of Custody")
-st.write("Register, track, transfer and verify digital evidence.")
+streamlit
+supabase
+pandas
+fpdf2
